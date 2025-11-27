@@ -1,0 +1,64 @@
+*,
+*::before,
+*::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+span {
+    display: block;
+}
+
+.clock__number {
+    font-size: 3rem;
+}
+
+.clock__title-text {
+    font-size: 1rem;/* you might want to change */
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex: 0 0 auto;
+}
+
+.digital-clock {
+    padding-bottom: 1rem;
+}
+
+.clock {
+    display: flex;
+    flex-direction: row;
+    flex: 0 0 auto;
+    gap: 0.5rem;
+}
+
+.clock__time {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex: 0 0 auto;
+    width: 100px;
+}
+
+
+.clock__hours,
+.clock__minutes,
+.clock__seconds {
+    width: 100%;
+    background-color: red;
+} 
+
+.clock__title-text {
+    width: 100%;
+    background-color: green;
+}

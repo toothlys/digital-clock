@@ -8,6 +8,7 @@
 
 span {
     display: block;
+    color: antiquewhite
 }
 
 .clock__number {
@@ -28,9 +29,10 @@ body {
     justify-content: center;
     align-items: center;
     flex: 0 0 auto;
+    background-color: darkorchid;
 }
 
-.digital-clock {
+.clock-heading {
     padding-bottom: 1rem;
 }
 
@@ -38,7 +40,7 @@ body {
     display: flex;
     flex-direction: row;
     flex: 0 0 auto;
-    gap: 0.5rem;
+    gap: 0.7rem;
 }
 
 .clock__time {
@@ -51,14 +53,22 @@ body {
 }
 
 
-.clock__hours,
-.clock__minutes,
-.clock__seconds {
-    width: 100%;
-    background-color: red;
+.clock__number {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 0 0 auto;
+    width: 100px;
+    height: 70px;
+    background-color: rgb(137, 104, 199);
 } 
 
-.clock__title-text {
+.clock__title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 0 0 auto;
     width: 100%;
-    background-color: green;
+    height: 30px;
+    background-color: rgb(46, 29, 139);
 }
